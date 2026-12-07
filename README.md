@@ -1,6 +1,10 @@
 # Kometa Incoming!
 
-A retro pixel arcade starring a fearless dachshund. Four seasons, changing garden mazes, mischievous dogs and one final boss. Find your human!
+![Kometa Incoming! cover](cover.jpg)
+
+**Tiny dachshund. Big ambitions. Zero fear of consequences.**
+
+Guide Kometa through four seasons, chomp mischievous dogs, chase pigeons, dodge poop and slippery puddles, defeat the Angry Dog boss, and find your human!
 
 [Play in your browser](https://comi-vs-everybody.elizarova-designer.chatgpt.site/)
 
