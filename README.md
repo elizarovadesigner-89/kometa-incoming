@@ -6,7 +6,7 @@
 
 Guide Kometa through four seasons, chomp mischievous dogs, chase pigeons, dodge poop and slippery puddles, defeat the Angry Dog boss, and find your human!
 
-[Play in your browser](https://comi-vs-everybody.elizarova-designer.chatgpt.site/)
+[Play in your browser](https://juliaelizarova.ru/kometa/)
 
 **Controls:** Arrow keys / WASD — move; Z — bite; P / Space — pause. Touch controls available.
 
